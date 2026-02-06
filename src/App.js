@@ -16,7 +16,6 @@ import AOS from "aos";
 import "aos/dist/aos.css";
 import ContactForm from "./components/ContactForm/ContactForm.jsx";
 import Loader from "./components/Loader/Loader.jsx";
-
 const Body = styled.div`
   background-color: ${({ theme }) => theme.bg};
   width: 100%;
